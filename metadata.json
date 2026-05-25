@@ -1,0 +1,6 @@
+{
+  "name": "DriveGuard AI",
+  "description": "Real-time traffic monitor and proximity alert system using computer vision to keep you safe on the road.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

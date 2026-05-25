@@ -1,0 +1,18 @@
+{
+  "short_name": "DriveGuard AI",
+  "name": "DriveGuard AI Traffic Monitor HUD",
+  "description": "Real-time traffic monitor and proximity alert system using computer vision to keep you safe on the road.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#05070a",
+  "theme_color": "#007aff",
+  "display": "standalone",
+  "orientation": "landscape"
+}
